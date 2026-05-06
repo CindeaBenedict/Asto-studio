@@ -1,0 +1,25 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Vendor archives (keep extracted SDK folder; omit huge zip)
+*.zip
+
+.DS_Store
+
+# Touptek SDK vendor drop: only Python API + macOS lib needed for astro-studio backend
+toupcamsdk.20260128/*
+!toupcamsdk.20260128/python/
+!toupcamsdk.20260128/python/**
+!toupcamsdk.20260128/mac/
+!toupcamsdk.20260128/mac/**
+
+toupcamsdk.20260128/python/__pycache__/
